@@ -1,0 +1,233 @@
+[
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Akarius",
+    "rerolled": true,
+    "avg": 100,
+    "stddev": 0,
+    "min": 100,
+    "max": 100,
+    "pop": 50,
+    "median": 100
+  },
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Aksondol",
+    "rerolled": false,
+    "avg": 100,
+    "stddev": 0,
+    "min": 100,
+    "max": 100,
+    "pop": 50,
+    "median": 100
+  },
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Aksondol",
+    "rerolled": true,
+    "avg": 600,
+    "stddev": 0,
+    "min": 600,
+    "max": 600,
+    "pop": 50,
+    "median": 600
+  },
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Athodai",
+    "rerolled": false,
+    "avg": 100,
+    "stddev": 0,
+    "min": 100,
+    "max": 100,
+    "pop": 50,
+    "median": 100
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Braton",
+    "rerolled": false,
+    "avg": 30,
+    "stddev": 0,
+    "min": 30,
+    "max": 30,
+    "pop": 50,
+    "median": 30
+  },
+  {
+    "itemType": "Melee Riven Mod",
+    "compatibility": "Broken War",
+    "rerolled": false,
+    "avg": 75,
+    "stddev": 0,
+    "min": 75,
+    "max": 75,
+    "pop": 50,
+    "median": 75
+  },
+  {
+    "itemType": "Shotgun Riven Mod",
+    "compatibility": "Coda Bassocyst",
+    "rerolled": true,
+    "avg": 35,
+    "stddev": 0,
+    "min": 35,
+    "max": 35,
+    "pop": 50,
+    "median": 35
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Haalvu",
+    "rerolled": true,
+    "avg": 150,
+    "stddev": 0,
+    "min": 150,
+    "max": 150,
+    "pop": 50,
+    "median": 150
+  },
+  {
+    "itemType": "Archgun Riven Mod",
+    "compatibility": "Imperator",
+    "rerolled": false,
+    "avg": 10,
+    "stddev": 0,
+    "min": 10,
+    "max": 10,
+    "pop": 50,
+    "median": 10
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Kuva Chakkhurr",
+    "rerolled": false,
+    "avg": 30,
+    "stddev": 0,
+    "min": 30,
+    "max": 30,
+    "pop": 50,
+    "median": 30
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Kuva Chakkhurr",
+    "rerolled": true,
+    "avg": 300,
+    "stddev": 0,
+    "min": 300,
+    "max": 300,
+    "pop": 50,
+    "median": 300
+  },
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Laetum",
+    "rerolled": false,
+    "avg": 75,
+    "stddev": 0,
+    "min": 75,
+    "max": 75,
+    "pop": 50,
+    "median": 75
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Latron",
+    "rerolled": true,
+    "avg": 275,
+    "stddev": 0,
+    "min": 275,
+    "max": 275,
+    "pop": 50,
+    "median": 275
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Nataruk",
+    "rerolled": false,
+    "avg": 40,
+    "stddev": 0,
+    "min": 40,
+    "max": 40,
+    "pop": 50,
+    "median": 40
+  },
+  {
+    "itemType": "Shotgun Riven Mod",
+    "compatibility": "Rauta",
+    "rerolled": true,
+    "avg": 50,
+    "stddev": 0,
+    "min": 50,
+    "max": 50,
+    "pop": 50,
+    "median": 50
+  },
+  {
+    "itemType": "Melee Riven Mod",
+    "compatibility": "Sarofang",
+    "rerolled": true,
+    "avg": 70,
+    "stddev": 0,
+    "min": 70,
+    "max": 70,
+    "pop": 50,
+    "median": 70
+  },
+  {
+    "itemType": "Shotgun Riven Mod",
+    "compatibility": "Sobek",
+    "rerolled": false,
+    "avg": 50,
+    "stddev": 0,
+    "min": 50,
+    "max": 50,
+    "pop": 50,
+    "median": 50
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Stahlta",
+    "rerolled": true,
+    "avg": 35,
+    "stddev": 0,
+    "min": 35,
+    "max": 35,
+    "pop": 50,
+    "median": 35
+  },
+  {
+    "itemType": "Shotgun Riven Mod",
+    "compatibility": "Strun",
+    "rerolled": true,
+    "avg": 45,
+    "stddev": 5,
+    "min": 40,
+    "max": 50,
+    "pop": 100,
+    "median": 45
+  },
+  {
+    "itemType": "Pistol Riven Mod",
+    "compatibility": "Vesper 77",
+    "rerolled": true,
+    "avg": 1500,
+    "stddev": 0,
+    "min": 1500,
+    "max": 1500,
+    "pop": 50,
+    "median": 1500
+  },
+  {
+    "itemType": "Rifle Riven Mod",
+    "compatibility": "Vinquibus",
+    "rerolled": false,
+    "avg": 20,
+    "stddev": 0,
+    "min": 20,
+    "max": 20,
+    "pop": 50,
+    "median": 20
+  }
+]

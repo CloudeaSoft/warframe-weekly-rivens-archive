@@ -1,8 +1,8 @@
 {
   "platforms": {
     "PC": {
-      "latestWeek": "2026_W48",
-      "fileCount": 123,
+      "latestWeek": "2026_W49",
+      "fileCount": 124,
       "missingWeeks": [
         "2020_W02",
         "2020_W15",
@@ -947,8 +947,8 @@
       ]
     },
     "SWI": {
-      "latestWeek": "2026_W48",
-      "fileCount": 75,
+      "latestWeek": "2026_W49",
+      "fileCount": 76,
       "missingWeeks": [
         "2020_W02",
         "2020_W15",
