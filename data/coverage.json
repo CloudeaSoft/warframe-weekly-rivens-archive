@@ -1,8 +1,8 @@
 {
   "platforms": {
     "PC": {
-      "latestWeek": "2026_W50",
-      "fileCount": 125,
+      "latestWeek": "2026_W51",
+      "fileCount": 126,
       "missingWeeks": [
         "2020_W02",
         "2020_W15",
@@ -285,8 +285,8 @@
       ]
     },
     "PS4": {
-      "latestWeek": "2026_W50",
-      "fileCount": 77,
+      "latestWeek": "2026_W51",
+      "fileCount": 78,
       "missingWeeks": [
         "2020_W02",
         "2020_W15",
